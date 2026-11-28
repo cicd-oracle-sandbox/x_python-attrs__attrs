@@ -1,0 +1,4 @@
+upstream: https://github.com/python-attrs/attrs
+commit: a7eab339431a0aff7fa39e1ad89f03dae200bf4d
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
